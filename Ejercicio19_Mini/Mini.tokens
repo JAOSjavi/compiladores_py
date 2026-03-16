@@ -1,0 +1,9 @@
+PRINT=1
+ID=2
+NUM=3
+IGUAL=4
+MAS=5
+WS=6
+'print'=1
+'='=4
+'+'=5
